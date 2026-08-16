@@ -1,0 +1,10 @@
+{
+  "name": "Mon Parcours de Fidélité",
+  "short_name": "Fidélité",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f3f8",
+  "theme_color": "#17142f",
+  "lang": "fr",
+  "description": "Tableau de bord personnel de discipline, prière, Parole et fidélité."
+}
